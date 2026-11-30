@@ -397,8 +397,8 @@ public class ConfigScope internal constructor(
     /**
      * Sets the probability, from 0 to 1, that a reference field is generated as `null`, as
      * `GeneratorConfig.Builder.objectNullProbability` does. It does not read Kotlin nullability: any
-     * non-primitive field without a rule can become `null`, so keep it at 0 for types with non-null properties. A probability outside 0..1 fails with the
-     * builder's `IllegalArgumentException`.
+     * non-primitive field without a rule can become `null`, so keep it at 0 for types with non-null
+     * properties. A probability outside 0..1 fails with the builder's `IllegalArgumentException`.
      */
     public fun objectNullProbability(probability: Double) {
         builder.objectNullProbability(probability)

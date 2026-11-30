@@ -83,11 +83,13 @@ class ConfigScopeSettingsTest :
             it("rejects objectNullProbability above 1 and below 0") {
                 shouldThrow<IllegalArgumentException> { krandomConfig { objectNullProbability(1.1) } }
                 shouldThrow<IllegalArgumentException> { krandomConfig { objectNullProbability(-0.1) } }
+                shouldThrow<IllegalArgumentException> { krandomConfig { objectNullProbability(Double.NaN) } }
             }
 
             it("rejects objectOptionalEmptyProbability above 1 and below 0") {
                 shouldThrow<IllegalArgumentException> { krandomConfig { objectOptionalEmptyProbability(1.1) } }
                 shouldThrow<IllegalArgumentException> { krandomConfig { objectOptionalEmptyProbability(-0.1) } }
+                shouldThrow<IllegalArgumentException> { krandomConfig { objectOptionalEmptyProbability(Double.NaN) } }
             }
 
             it("rejects an out-of-range probability inside krandom config") {
