@@ -297,7 +297,8 @@ val config = krandomConfig {
 ```
 
 `objectNullProbability` does not read Kotlin nullability: any non-primitive field without a rule can become
-`null`, so use it only for types whose properties are all nullable, or cover the others with rules. A probability
+`null`, so use it only for types whose properties are all nullable, or cover the others with rules. A type with a
+non-null constructor parameter fails with `ObjectGenerationException` when that parameter resolves to `null`. A probability
 outside 0..1 fails with the builder's `IllegalArgumentException`. The same functions work in
 `krandom<T> { config { ... } }`.
 

@@ -5,6 +5,7 @@
  */
 package io.github.frikit.krandom.dsl
 
+import io.github.frikit.krandom.generator.`object`.exception.ObjectGenerationException
 import io.kotest.assertions.throwables.shouldThrow
 import io.kotest.core.spec.style.DescribeSpec
 import io.kotest.matchers.shouldBe
@@ -64,6 +65,12 @@ class ConfigScopeSettingsTest :
                 fixture.nickname.isPresent shouldBe true
             }
 
+            it("objectNullProbability(1.0) fails to construct a type with a non-null constructor parameter") {
+                shouldThrow<ObjectGenerationException> {
+                    krandom<NonNullSettingsFixture> { config { objectNullProbability(1.0) } }
+                }
+            }
+
             it("clock bounds the createdAt semantic field relative to the fixed clock") {
                 val oldClock = Clock.fixed(Instant.parse("2000-01-01T00:00:00Z"), ZoneOffset.UTC)
                 val fixture =
@@ -102,14 +109,18 @@ class ConfigScopeSettingsTest :
 
 class NullableSettingsFixture {
     var id: Int = 0
-    var note: String? = null
+    var note: String? = "initial"
 }
 
 class OptionalSettingsFixture {
     var id: Int = 0
-    var nickname: Optional<String> = Optional.empty()
+    var nickname: Optional<String> = Optional.of("initial")
 }
 
 class InstantSettingsFixture {
     var createdAt: Instant = Instant.EPOCH
 }
+
+data class NonNullSettingsFixture(
+    val name: String,
+)
