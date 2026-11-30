@@ -38,5 +38,5 @@ dependencies {
     testImplementation("io.github.frikit:krandom-kotlin-dsl")
     testImplementation("junit:junit:4.13.2")
     // Android classes are stubs in local unit tests, so a mock stands in for a Uri.
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 }
