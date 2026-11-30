@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Kotlin DSL: `config { }` and `krandomConfig { }` accept `objectNullProbability(probability)`,
+  `objectOptionalEmptyProbability(probability)` and `clock(clock)`, each forwarding to the
+  `GeneratorConfig.Builder` method of the same name. `objectNullProbability` does not read Kotlin nullability.
+  A probability outside 0..1 fails with the builder's
+  `IllegalArgumentException`. No existing signature, default or seeded output changes.
+
 ## [4.1.0] - 2026-11-24
 
 ### Changed

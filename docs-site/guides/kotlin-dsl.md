@@ -279,6 +279,28 @@ The DSL matches the Java builder defaults with one intentional, documented diffe
 replace property initializers. A `rule(...)` replaces its property's initializer, as field rules do in
 the Java API.
 
+## Null, empty Optional and clock settings (4.2+)
+
+`config { }` also forwards three `GeneratorConfig.Builder` settings that object fixtures often need:
+
+```kotlin
+import java.time.Clock
+import java.time.Instant
+import java.time.ZoneOffset
+
+val config = krandomConfig {
+    seed(42L)
+    objectNullProbability(0.25)           // chance a reference field is null, 0..1
+    objectOptionalEmptyProbability(0.5)   // chance an Optional field is Optional.empty(), 0..1
+    clock(Clock.fixed(Instant.parse("2026-01-01T00:00:00Z"), ZoneOffset.UTC))
+}
+```
+
+`objectNullProbability` does not read Kotlin nullability: any non-primitive field without a rule can become
+`null`, so use it only for types whose properties are all nullable, or cover the others with rules. A probability
+outside 0..1 fails with the builder's `IllegalArgumentException`. The same functions work in
+`krandom<T> { config { ... } }`.
+
 ## Opt-in independent streams (2.3+)
 
 ```kotlin

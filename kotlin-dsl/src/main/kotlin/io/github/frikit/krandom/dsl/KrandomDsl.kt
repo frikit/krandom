@@ -394,6 +394,33 @@ public class ConfigScope internal constructor(
         builder.objectUniqueFields(*fieldNames)
     }
 
+    /**
+     * Sets the probability, from 0 to 1, that a reference field is generated as `null`, as
+     * `GeneratorConfig.Builder.objectNullProbability` does. It does not read Kotlin nullability: any
+     * non-primitive field without a rule can become `null`, so keep it at 0 for types with non-null properties. A probability outside 0..1 fails with the
+     * builder's `IllegalArgumentException`.
+     */
+    public fun objectNullProbability(probability: Double) {
+        builder.objectNullProbability(probability)
+    }
+
+    /**
+     * Sets the probability, from 0 to 1, that an `Optional<T>` field is generated as `Optional.empty()`, as
+     * `GeneratorConfig.Builder.objectOptionalEmptyProbability` does. A probability outside 0..1 fails with the
+     * builder's `IllegalArgumentException`.
+     */
+    public fun objectOptionalEmptyProbability(probability: Double) {
+        builder.objectOptionalEmptyProbability(probability)
+    }
+
+    /**
+     * Sets the clock used by relative temporal generators and semantic object generation, as
+     * `GeneratorConfig.Builder.clock` does.
+     */
+    public fun clock(clock: java.time.Clock) {
+        builder.clock(clock)
+    }
+
     /** Selects the explicit object construction policy (safe by default in v2). */
     public fun constructionPolicy(policy: io.github.frikit.krandom.generator.`object`.ObjectConstructionPolicy) {
         builder.objectConstructionPolicy(policy)
