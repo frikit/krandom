@@ -1,5 +1,9 @@
 # Contributing to krandom
 
+> **kRandom is no longer developed and will be archived.** New contributions, bug fixes included, go to its
+> successor, [random-data-generator](https://github.com/frikit/random-data-generator-core); see its contributing
+> guide. The rest of this page describes how kRandom was built and checked, for reference.
+
 Thank you for your interest in contributing to krandom! This document describes the workflow and requirements for contributing.
 
 Before changing code, read the development guides: [architecture](docs/development/architecture.md),
@@ -147,7 +151,8 @@ These scripts are run by hand; none of them is part of the pre-commit gate.
 
 ## Reporting issues
 
-Use [GitHub Issues](https://github.com/frikit/krandom/issues) for bug reports and feature requests. Include:
+Report bugs and request features in the
+[random-data-generator issues](https://github.com/frikit/random-data-generator-core/issues). Include:
 
 - Java version and OS
 - Minimal reproducing code or test case
