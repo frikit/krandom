@@ -95,7 +95,7 @@ and skips itself on an older test Java.
   `gradle/verification-metadata.xml`; see [dependency reproducibility](docs/development/dependency-reproducibility.md)
   for updating it, including for Dependabot pull requests.
 - **Formatting**: Spotless formats Java with [Palantir Java Format](https://github.com/palantir/palantir-java-format)
-  and Kotlin sources and Gradle scripts with [ktlint](https://pinterest.github.io/ktlint/), and applies
+  and Kotlin sources and Gradle scripts with [ktlint](https://ktlint.github.io/ktlint/), and applies
   the MIT license header; `.editorconfig` carries the shared indentation and 120-column line length.
   Run `./gradlew spotlessApply` before committing. `spotlessCheck` is part of `check`, so the
   pre-commit gate and CI reject unformatted code. The one-time reformat commit is listed in
