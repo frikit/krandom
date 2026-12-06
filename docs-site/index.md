@@ -4,6 +4,12 @@ title: Home
 permalink: /
 ---
 
+> **kRandom is no longer developed and will be archived.** Its successor is
+> [random-data-generator](https://github.com/frikit/random-data-generator-core); see its
+> [documentation](https://frikit.github.io/random-data-generator-core/) and the
+> [migration guide from kRandom](https://frikit.github.io/random-data-generator-core/from-krandom/). kRandom 4.1.0
+> stays on Maven Central and keeps working.
+
 # kRandom Java Documentation
 
 kRandom is a Java random-data generation library built for test fixtures, seedable fake data, and

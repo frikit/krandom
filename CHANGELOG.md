@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Deprecated
+
+- kRandom as a whole: it is no longer developed, will be archived, and gets no further release. Its successor is
+  [random-data-generator](https://github.com/frikit/random-data-generator-core), with a new package, new Maven
+  coordinates and a cleaned-up API; see its
+  [migration guide from kRandom](https://frikit.github.io/random-data-generator-core/from-krandom/). kRandom 4.1.0
+  stays on Maven Central.
+
 ## [4.1.0] - 2026-11-24
 
 ### Changed

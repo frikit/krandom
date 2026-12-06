@@ -1,5 +1,14 @@
 # kRandom
 
+> **kRandom is no longer developed and will be archived.** Its successor is
+> [random-data-generator](https://github.com/frikit/random-data-generator-core), which started from the kRandom 4.1.0
+> code and covers Java, Kotlin and Scala; new work happens there. See its
+> [documentation](https://frikit.github.io/random-data-generator-core/) and the
+> [migration guide from kRandom](https://frikit.github.io/random-data-generator-core/from-krandom/). It has a new
+> package (`io.github.frikit.rdg`), new Maven coordinates (`io.github.frikit:random-data-generator-*`) and a
+> cleaned-up API, and many generators give different values for the same seed. kRandom 4.1.0 stays on Maven Central
+> and keeps working.
+
 [![tests + coverage](https://github.com/frikit/krandom/actions/workflows/continuous-integration-workflow.yml/badge.svg)](https://github.com/frikit/krandom/actions/workflows/continuous-integration-workflow.yml)
 [![codecov](https://codecov.io/github/frikit/krandom/graph/badge.svg?token=CpcHkmbzo7)](https://codecov.io/github/frikit/krandom)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.frikit/krandom-core?label=maven%20central)](https://central.sonatype.com/artifact/io.github.frikit/krandom-core)
@@ -25,7 +34,8 @@ kRandom is a random and fake-data generation toolkit for Java 17 and later, from
 
 ## Current status
 
-- Latest stable release: `4.1.0`; current repository development line: `4.2.0-SNAPSHOT`.
+- Latest stable release: `4.1.0`, the last kRandom release; current repository development line: `4.2.0-SNAPSHOT`,
+  which will not be released.
 - Java-first architecture.
 - `core` is the only behavior source of truth.
 - `bom` aligns the versions of all published modules.
@@ -249,7 +259,8 @@ and the platform requirements; check the [changelog](CHANGELOG.md) before upgrad
 
 ## Getting help
 
-- [GitHub Issues](https://github.com/frikit/krandom/issues) for bug reports and feature requests
+- [random-data-generator issues](https://github.com/frikit/random-data-generator-core/issues) for bug reports and
+  feature requests; kRandom itself gets no more changes
 - [FAQ](docs-site/faq.md) for common questions, also published at [frikit.github.io/krandom](https://frikit.github.io/krandom/)
 
 ## Docs

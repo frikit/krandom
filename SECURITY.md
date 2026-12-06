@@ -2,13 +2,14 @@
 
 ## Supported Versions
 
-Only the latest release is maintained (see [VERSIONING.md](VERSIONING.md)). A security fix
-ships as a new release on the current line; earlier releases receive no fixes.
+kRandom is no longer developed and will be archived: no version, 4.1.0 included, gets security
+fixes, and no fixed release will follow. Its successor is
+[random-data-generator](https://github.com/frikit/random-data-generator-core); for its supported
+versions, see its own security policy.
 
 | Version | Supported |
 | ------- | --------- |
-| latest release | Yes |
-| earlier releases | No |
+| all releases, 4.1.0 included | No |
 
 ## Reporting a Vulnerability
 
@@ -23,15 +24,15 @@ Please **do not open a public GitHub issue** for security reports.
    clear description of the issue plus steps to reproduce.
 
 You will get an acknowledgement within **5 business days**. Expect updates
-on the triage outcome and target fix window within **15 business days** of
-acknowledgement.
+on the triage outcome within **15 business days** of acknowledgement.
 
 ## Disclosure Process
 
-- We work with the reporter on a fix in a private fork.
+- kRandom gets no fix. If the issue also affects random-data-generator,
+  report it there as its security policy describes.
 - A CVE is requested when impact warrants one.
-- The fix is released, the advisory is published, and the reporter is
-  credited (unless they prefer to remain anonymous).
+- The advisory is published, and the reporter is credited (unless they
+  prefer to remain anonymous).
 
 ## Scope
 
