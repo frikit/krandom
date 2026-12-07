@@ -18,7 +18,7 @@ dependencies {
     testRuntimeOnly(libs.junit.platform.launcher)
 
     // Competitor libraries for comparative benchmarks
-    implementation("net.datafaker:datafaker:2.7.0")
+    implementation("net.datafaker:datafaker:3.0.0")
     implementation("org.jeasy:easy-random:6.0.1")
     implementation("org.instancio:instancio-core:6.2.1")
     implementation("com.github.javafaker:javafaker:1.0.2") {
